@@ -1,2 +1,2 @@
-Aplikasi Puty
-Aplikasi SSH
+1. Aplikasi Puty
+2. Aplikasi SSH
