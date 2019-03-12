@@ -17,3 +17,5 @@ FTP Secara Default Login Menggunakan Linux Account
 Secara default semua user pada linux mempunya FTP account, untuk menambahkan user menggunakan bisa menggunakan perintah seperti dibawah
 
 `adduser username`
+
+Lalu akan diminta memasukkan password dan identitas lainnya, setelah itu directory user tersebut ada di `/home/username`
