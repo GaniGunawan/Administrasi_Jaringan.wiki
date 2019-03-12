@@ -100,9 +100,9 @@ Lalu Sesuaikan konfigurasi seperti dibawah
 
 `@       IN      NS      bem.poltektedc.org.`
 
-        `IN      A       192.168.5.5`
+`        IN      A       192.168.5.5`
 
-        `IN      A       192.168.5.5`
+`        IN      A       192.168.5.5`
 
 `www     IN      A       192.168.5.5`
 
