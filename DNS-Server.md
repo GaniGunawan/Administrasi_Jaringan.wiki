@@ -4,11 +4,11 @@ Prinsip kerja dari DNS Server adalah dengan menerjemahkan sebuah nama jaringan k
 Adapun DNS Server dan Client DNS sendiri dinamakan sebagai name servers. Client atau revolver mengirimkan sebuah permintaan menuju name servers berbent queries. Name Server sendiri nantinya memproses melalui cara pengecekan menuju local database DNS. Kemudian jika yang dicari ternyata tak ada dalam local database, sehingga name servers tadilah yang nantinya menghubungi jaringan name servers yang lainnya. Bisa juga DNS yang bertugas mengirimkan sebuah message failure apabila permintaan pada client tak ditemukan. Biasanya proses yang terjadi di atas dinamakan Forward Lookup Query, di mana permintaan client akan di proses melalui pemetaan host ke dalam IP Address.
 
 ## Instalasi dan Konfigurasi DNS Server Pada Ubuntu Server 16
-Konfigurasi Ip Address
+-> Konfigurasi Ip Address
 
 `nano /etc/network/interfaces`
 
-Isikan configurasi Ip Address seperti dibawah
+-> Isikan konfigurasi Ip Address seperti dibawah
 
 `# The primary network interface`
 
@@ -31,19 +31,19 @@ Isikan configurasi Ip Address seperti dibawah
 
 `iface enp0s8 inet dhcp` <- Alamat Ip ISP Untuk Koneksi ke Internet
 
-Install DNS Server
+-> Install DNS Server
 
 `apt-get install bind9`
 
-Masuk ke Direktori Bind9
+-> Masuk ke Direktori Bind9
 
 `cd /etc/bind`
 
-Configurasi File named.conf.local
+-> Configurasi File named.conf.local
 
 `nano named.conf.local`
 
-Isikan Configurasi Seperti Dibawah
+-> Isikan Configurasi Seperti Dibawah
 
 `zone "bem.poltektedc.org" {`
 
@@ -64,7 +64,7 @@ Isikan Configurasi Seperti Dibawah
 
 Sesudah itu save configurasinya dengan `ctrl+x` `y` `Enter`
 
-5. Copykan file db.local ke db.1 dan db.127 ke db.2
+-> Copykan file db.local ke db.1 dan db.127 ke db.2
 
 `cp db.local db.1`
 
