@@ -58,5 +58,9 @@ Isikan Configurasi Seperti Dibawah
 
 `};`
 
+Sesudah itu save configurasinya dengan `ctrl+x` `y` `Enter`
+
+5. 
+
 
 
