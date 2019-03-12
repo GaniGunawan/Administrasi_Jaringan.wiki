@@ -26,4 +26,6 @@ Isikan configurasi Ip Address Seperti dibawah
         `dns-search bem.poltektedc.org`
 
 
-`auto enp0s8` <- Alamat Ip ISP Untuk Koneksi Keinternet
+`auto enp0s8`
+
+`iface enp0s8 inet dhcp` <- Alamat Ip ISP Untuk Koneksi Keinternet
