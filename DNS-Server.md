@@ -10,25 +10,25 @@ Adapun DNS Server dan Client DNS sendiri dinamakan sebagai name servers. Client 
 
 Isikan konfigurasi Ip Address seperti dibawah
 
- # The primary network interface
+ > # The primary network interface
 
- auto enp0s3
+>  auto enp0s3
 
- iface enp0s3 inet static <- Alamat Ip Server
+>  iface enp0s3 inet static <- Alamat Ip Server
 
-        address 192.168.5.5
+>         address 192.168.5.5
 
-        netmask 255.255.255.0
+>         netmask 255.255.255.0
 
-        network 192.168.5.0
+>         network 192.168.5.0
 
-        dns-nameservers 192.168.5.5
+>         dns-nameservers 192.168.5.5
 
-        dns-search bem.poltektedc.org
+>         dns-search bem.poltektedc.org
 
- auto enp0s8
+>  auto enp0s8
 
- iface enp0s8 inet dhcp <- Alamat Ip ISP Untuk Koneksi ke Internet
+>  iface enp0s8 inet dhcp <- Alamat Ip ISP Untuk Koneksi ke Internet
 
 -> Install DNS Server
 
