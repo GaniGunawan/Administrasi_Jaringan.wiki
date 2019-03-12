@@ -39,11 +39,26 @@ Sesudah itu save konfigurasinya dengan `ctrl+x` `y` `Enter`
 `nano kata.txt`
 
 Lalu isikan situs yang ingin diblokir
+
 www.google.com
+
 www.facebook.com
+
 www.detik.com
 
 Sesudah itu save konfigurasinya dengan `ctrl+x` `y` `Enter`
+
+-> Restart Service Squid Proxy
+
+`/etc/init.d/squid restart`
+
+-> Setting Browser
+
+Buka browsernya lalu ke setting Proxy -> pilih yang manual configuration lalu masukan IP Server dan Port Squid Proxy nya
+
+Contoh IP Server 192.168.5.5 Port 3128
+
+Sesudah disetting coba buka situs yang tadi telah diblokir diserver apakah terblokir atau tidak.
 
 
 
