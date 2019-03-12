@@ -7,10 +7,15 @@
 `nano /etc/squid/squid.conf`
 
 Lalu tekan `ctrl+w` lalu ketikan `cache_mgr` lalu ubah cache_mgr namadomain
+
 Lalu tekan `ctrl+w` lalu ketikan `visible_hostname` lalu uabh visible_hostname namadomain
+
 Lalu tekan `ctrl+w` lalu ketikan `cache_dir ufs /var` lalu hapus tanda `#`
+
 Lalu tekan `ctrl+w` lalu ketikan `cache_mem` lalu ubah cache_mem 512 mb
+
 Lalu tekan `ctrl+w` lalu ketikan `http_access deny all` lalu hapus tanda `#`
+
 Lalu tekan `ctrl+w` lalu ketikan `acl CONNECT` lalu tambhakan dibawahnya
 
 `acl local src 192.168.5.0/24` -> (sesuaikan dengan ip server Anda)
