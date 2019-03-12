@@ -6,7 +6,7 @@ Adapun DNS Server dan Client DNS sendiri dinamakan sebagai name servers. Client 
 **Instalasi dan Konfigurasi DNS Server Pada Ubuntu Server 16**
 1. Konfigurasi Ip Address dengan perintah
 * `nano /etc/network/interfaces`
-* Isikan configurasi Ip Address Seperti dibawah
+Isikan configurasi Ip Address Seperti dibawah
 
 `The primary network interface`
 
