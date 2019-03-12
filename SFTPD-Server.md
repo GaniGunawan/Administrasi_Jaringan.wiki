@@ -14,4 +14,4 @@ ServerName `"domain/IP"`
 
 Hilangkan `#` pada DefaultRoot
 
-
+Sesudah itu save konfigurasinya dengan` ctrl+x` `y` `Enter`
