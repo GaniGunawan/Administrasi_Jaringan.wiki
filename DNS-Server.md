@@ -34,9 +34,29 @@ Isikan configurasi Ip Address seperti dibawah
 *  `apt-get install bind9`
 
 3. Masuk ke Direktori Bind9
-* `cd /etc/bind9`
+* `cd /etc/bind`
 
 4. Configurasi File named.conf.local
 * `nano named.conf.local`
+
+Isikan Configurasi Seperti Dibawah
+
+`zone "bem.poltektedc.org" {`
+
+`type master;`
+
+`file "/etc/bind/db.1";`
+
+`};`
+
+
+`zone "5.168.192.in-addr.arpa" {`
+
+`type master;`
+
+`file "/etc/bind/db.2";`
+
+`};`
+
 
 
