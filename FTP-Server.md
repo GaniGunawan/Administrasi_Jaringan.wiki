@@ -1,10 +1,10 @@
 -> Instalasi FTP Server
 
-`sudo apt-get install proftpd`
+`apt-get install proftpd`
 
-`sudo apt-get install pure-ftpd`
+`apt-get install pure-ftpd`
 
-`sudo apt-get install vsftpd`
+`apt-get install vsftpd`
 
 -> Masuk FTP Server
 
