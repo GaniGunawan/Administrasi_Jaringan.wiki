@@ -5,4 +5,4 @@ Adapun DNS Server dan Client DNS sendiri dinamakan sebagai name servers. Client 
 
 **Instalasi dan Konfigurasi DNS Server Pada Ubuntu Server 16**
 1. Install DNS Server dengan perintah
-apt-get install bind9
+* apt-get install bind9
