@@ -9,7 +9,9 @@ Adapun DNS Server dan Client DNS sendiri dinamakan sebagai name servers. Client 
 * Isikan configurasi Ip Address Seperti dibawah
 
 `The primary network interface`
+
 `auto enp0s3`
+
 `iface enp0s3 inet static`
         `address 192.168.5.5`
         `netmask 255.255.255.0`
