@@ -19,3 +19,9 @@ Secara default semua user pada linux mempunya FTP account, untuk menambahkan use
 `adduser username`
 
 Lalu akan diminta memasukkan password dan identitas lainnya, setelah itu directory user tersebut ada di `cd /home/username`
+
+-> Cara Remote Menggunakan FTP
+
+Dengan menggunakan aplikasi Puty Client dapat me remote server berbasis CLI, hanya dengan memasukan Ip Server dan Port FTP nya diaplikasi Puty dan Server pun data diremote oleh Client
+
+Contoh Ip Server 192.168.5.5 Port 22 - untuk FTP port yang dipake 22
