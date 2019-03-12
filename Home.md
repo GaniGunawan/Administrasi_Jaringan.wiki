@@ -4,6 +4,7 @@
 2. [DNS Server](https://github.com/GaniGunawan/Administrasi_Jaringan/wiki/DNS-Server)
 3. [FTP Server](https://github.com/GaniGunawan/Administrasi_Jaringan/wiki/FTP-Server) 
 4. [Telnet Server](https://github.com/GaniGunawan/Administrasi_Jaringan/wiki/Telnet-Server)
+5. [SSH Server](https://github.com/GaniGunawan/Administrasi_Jaringan/wiki/SSH-Server)
 
 
 
