@@ -12,9 +12,9 @@ Download software FTP client seperti Winscp atau Filezilla
 
 FTP Secara Default Login Menggunakan Linux Account
 
--> Membuat FTP Akun
+-> Membuat FTP Account
 
-Secara default semua user pada linux mempunya FTP account, untuk menambahkan user menggunakan bisa menggunakan perintah seperti dibawah
+Secara default semua user pada linux mempunya FTP account, untuk menambahkan user bisa menggunakan perintah seperti dibawah
 
 `adduser username`
 
