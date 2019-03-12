@@ -186,17 +186,3 @@ Kalau Berhasil Maka Hasilnya Akan Sama Seperti Dibawah
 `Address:        192.168.5.5#53`
 
 `5.5.168.192.in-addr.arpa        name = bem.poltektedc.org.`
-
-
-
-
-
-
-
-
-
-
-
-
-
-***
