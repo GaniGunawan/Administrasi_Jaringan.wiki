@@ -154,6 +154,14 @@ Lalu Sesuaikan Konfigurasinya Seperti Dibawah
 
 `ff02::2 ip6-allrouters`
 
+Sesudah Itu Save Konfigurasinya Tekan `ctrl+X` `y` `enter`
+
+-> Sesudah Semuanya Selesai Restart Service Bind9 dan Network Interfaces
+
+`/etc/init.d/bind9 restart`
+
+`/etc/init.d/networking restart`
+
 
 
 
