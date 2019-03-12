@@ -60,7 +60,9 @@ Isikan Configurasi Seperti Dibawah
 
 Sesudah itu save configurasinya dengan `ctrl+x` `y` `Enter`
 
-5. 
+5. Copykan file db.local ke db.1 dan db.127 ke db.2
+* `cp db.local db.1`
+* `cp db.127 db.2 `
 
 
 
