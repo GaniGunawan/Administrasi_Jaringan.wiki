@@ -18,7 +18,7 @@ Lalu tekan `ctrl+w` lalu ketikan `http_access deny all` lalu hapus tanda `#`
 
 Lalu tekan `ctrl+w` lalu ketikan `acl CONNECT` lalu tambhakan dibawahnya
 
-`acl local src 192.168.5.0/24` -> (sesuaikan dengan ip server Anda)
+`acl local src 192.168.5.0/24` -> (sesuaikan dengan IP Server Network Anda)
 
 `acl blokir dstdomain "/etc/squid3/blokir"`
 
@@ -29,6 +29,9 @@ Lalu tekan `ctrl+w` lalu ketikan `acl CONNECT` lalu tambhakan dibawahnya
 `http_access deny blokkey`
 
 `http_access allow local`
+
+Sesudah itu save konfigurasinya dengan `ctrl+x` `y` `Enter`
+
 
 
 
