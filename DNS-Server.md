@@ -8,7 +8,7 @@ Adapun DNS Server dan Client DNS sendiri dinamakan sebagai name servers. Client 
 
 `nano /etc/network/interfaces`
 
--> Isikan konfigurasi Ip Address seperti dibawah
+Isikan konfigurasi Ip Address seperti dibawah
 
 `# The primary network interface`
 
@@ -39,11 +39,11 @@ Adapun DNS Server dan Client DNS sendiri dinamakan sebagai name servers. Client 
 
 `cd /etc/bind`
 
--> Configurasi File named.conf.local
+-> konfigurasi File named.conf.local
 
 `nano named.conf.local`
 
--> Isikan Configurasi Seperti Dibawah
+Isikan konfigurasi Seperti Dibawah
 
 `zone "bem.poltektedc.org" {`
 
@@ -62,7 +62,7 @@ Adapun DNS Server dan Client DNS sendiri dinamakan sebagai name servers. Client 
 
 `};`
 
-Sesudah itu save configurasinya dengan `ctrl+x` `y` `Enter`
+Sesudah itu save konfigurasinya dengan `ctrl+x` `y` `Enter`
 
 -> Copykan file db.local ke db.1 dan db.127 ke db.2
 
