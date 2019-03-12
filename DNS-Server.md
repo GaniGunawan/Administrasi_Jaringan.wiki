@@ -5,6 +5,7 @@ Adapun DNS Server dan Client DNS sendiri dinamakan sebagai name servers. Client 
 
 **Instalasi dan Konfigurasi DNS Server Pada Ubuntu Server 16**
 1. Konfigurasi Ip Address dengan perintah
+
 `nano /etc/network/interfaces`
 
 Isikan configurasi Ip Address seperti dibawah
@@ -31,12 +32,15 @@ Isikan configurasi Ip Address seperti dibawah
 `iface enp0s8 inet dhcp` <- Alamat Ip ISP Untuk Koneksi ke Internet
 
 2. Install DNS Server
+
 `apt-get install bind9`
 
 3. Masuk ke Direktori Bind9
+
 `cd /etc/bind`
 
 4. Configurasi File named.conf.local
+
 `nano named.conf.local`
 
 Isikan Configurasi Seperti Dibawah
@@ -61,7 +65,9 @@ Isikan Configurasi Seperti Dibawah
 Sesudah itu save configurasinya dengan `ctrl+x` `y` `Enter`
 
 5. Copykan file db.local ke db.1 dan db.127 ke db.2
+
 `cp db.local db.1`
+
 `cp db.127 db.2 `
 
 
