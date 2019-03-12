@@ -14,7 +14,7 @@
 2. Netcat: Netcat adalah fitur utilitas jaringan, yang membaca dan menulis data melalui koneksi jaringan, dengan menggunakan TCP / IP protokol. Hal ini dirancang untuk menjadi yang handal “back-end” tool yang dapat digunakan
 3. Sam Spade : Sam Spade adalah multi network tools dengan banyak utilitas tambahan bahkan untuk spam. Termasuk utilitas seperti ping, whois, traceroute dan finger.
 4. NetscanTools Pro : Netscantools Pro adalah alat investigasi yang mengumpulkan informasi tentang internet atau LAN lokal pengguna, alamat IP, port, dan banyak jaringan lain yang lebih spesifik.
-5. Superscan : Superscan adalah port scanner yang menghubungkan yang berbasis TCP port ,pinger dan hostname resolver. Teknik asinkronisasi multithread membuat program ini sangat cepat dan fleksibel.
+5. Superscan : Superscan adalah port scanner yang menghubungkan yang berbasis TCP port pinger dan hostname resolver. Teknik asinkronisasi multithread membuat program ini sangat cepat dan fleksibel.
 
 **Tools Untuk Memantau Traffik Jaringan**
 1. Ntop: Ntop dalah tool untuk melihat traffik di network dan menampilkannya untuk kita dalam bentuk yang luar biasa hebat. NTOP melakukan probing hampir sama dengan program top pada linux sehingga admin dapat melihat aktifitas network dengan mudahnya.
