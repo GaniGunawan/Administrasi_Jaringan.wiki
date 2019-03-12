@@ -70,5 +70,44 @@ Sesudah itu save konfigurasinya dengan `ctrl+x` `y` `Enter`
 
 `cp db.127 db.2 `
 
+-> Lalu Konfigurasi File db.1
+
+`nano db.1`
+
+Lalu Sesuaikan konfigurasi seperti dibawah
+
+`;`
+
+`; BIND data file for local loopback interface`
+
+`;`
+
+`$TTL    604800`
+
+`@       IN      SOA     bem.poltektedc.org. root.bem.poltektedc.org. (`
+
+                              `2         ; Serial`
+
+                         `604800         ; Refresh`
+
+                          `86400         ; Retry`
+
+                        `2419200         ; Expire`
+
+                         `604800 )       ; Negative Cache TTL`
+
+`;`
+
+`@       IN      NS      bem.poltektedc.org.`
+
+        `IN      A       192.168.5.5`
+
+        `IN      A       192.168.5.5`
+
+`www     IN      A       192.168.5.5`
+
+
+
+
 
 
