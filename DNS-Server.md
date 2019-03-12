@@ -166,7 +166,7 @@ Sesudah Itu Save Konfigurasinya Tekan `ctrl+X` `y` `enter`
 
 `nslookup bem.poltektedc.org`
 
-Kalau Berhasil Maka Hasilnya Seperti Dibawah
+Kalau Berhasil Maka Hasilnya Akan Sama Seperti Dibawah
 
 `Server:         192.168.5.5`
 
@@ -175,6 +175,21 @@ Kalau Berhasil Maka Hasilnya Seperti Dibawah
 `Name:   bem.poltektedc.org`
 
 `Address: 192.168.5.5`
+
+-> Coba nslookup Lagi Dengan Menggunakan Ip Server
+
+`nslookup 192.168.5.5`
+
+Kalau Berhasil Maka Hasilnya Akan Sama Seperti Dibawah
+
+`Server:         192.168.5.5`
+
+`Address:        192.168.5.5#53`
+
+`5.5.168.192.in-addr.arpa        name = bem.poltektedc.org.`
+
+
+
 
 
 
