@@ -162,7 +162,19 @@ Sesudah Itu Save Konfigurasinya Tekan `ctrl+X` `y` `enter`
 
 `/etc/init.d/networking restart`
 
+-> Lalu Coba DNS Server Yang Telah Dibuat Dengan Perintah nslookup
 
+Kalau Berhasil Maka Hasilnya Seperti Dibawah
+
+`nslookup bem.poltektedc.org`
+
+`Server:         192.168.5.5`
+
+`Address:        192.168.5.5#53`
+
+`Name:   bem.poltektedc.org`
+
+`Address: 192.168.5.5`
 
 
 
