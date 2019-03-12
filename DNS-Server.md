@@ -7,7 +7,7 @@ Adapun DNS Server dan Client DNS sendiri dinamakan sebagai name servers. Client 
 1. Konfigurasi Ip Address dengan perintah
 * `nano /etc/network/interfaces`
 
-Isikan configurasi Ip Address Seperti dibawah
+Isikan configurasi Ip Address seperti dibawah
 
 `# The primary network interface`
 
@@ -29,3 +29,14 @@ Isikan configurasi Ip Address Seperti dibawah
 `auto enp0s8`
 
 `iface enp0s8 inet dhcp` <- Alamat Ip ISP Untuk Koneksi ke Internet
+
+2. Install DNS Server
+*  `apt-get install bind9`
+
+3. Masuk ke Direktori Bind9
+* `cd /etc/bind9`
+
+4. Configurasi File named.conf.local
+* `nano named.conf.local`
+
+
