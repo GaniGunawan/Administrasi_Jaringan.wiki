@@ -32,6 +32,19 @@ Lalu tekan `ctrl+w` lalu ketikan `acl CONNECT` lalu tambhakan dibawahnya
 
 Sesudah itu save konfigurasinya dengan `ctrl+x` `y` `Enter`
 
+-> Lalu Masuk Kedirektori Home Buat Sebuah File Text Untuk Membuat List Situs Yang Ingin Diblokir
+
+`nano /home/user/`
+
+`nano kata.txt`
+
+Lalu isikan situs yang ingin diblokir
+www.google.com
+www.facebook.com
+www.detik.com
+
+Sesudah itu save konfigurasinya dengan `ctrl+x` `y` `Enter`
+
 
 
 
