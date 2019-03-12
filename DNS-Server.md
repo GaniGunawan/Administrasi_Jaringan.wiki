@@ -164,9 +164,9 @@ Sesudah Itu Save Konfigurasinya Tekan `ctrl+X` `y` `enter`
 
 -> Lalu Coba DNS Server Yang Telah Dibuat Dengan Perintah nslookup
 
-Kalau Berhasil Maka Hasilnya Seperti Dibawah
-
 `nslookup bem.poltektedc.org`
+
+Kalau Berhasil Maka Hasilnya Seperti Dibawah
 
 `Server:         192.168.5.5`
 
