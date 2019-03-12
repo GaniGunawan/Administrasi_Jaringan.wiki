@@ -10,7 +10,7 @@ Adapun DNS Server dan Client DNS sendiri dinamakan sebagai name servers. Client 
 
 Isikan konfigurasi Ip Address seperti dibawah
 
-`# The primary network interface
+# The primary network interface
 
 auto enp0s3
 
@@ -28,7 +28,9 @@ iface enp0s3 inet static <- Alamat Ip Server
 
 auto enp0s8
 
-iface enp0s8 inet dhcp` <- Alamat Ip ISP Untuk Koneksi ke Internet
+iface enp0s8 inet dhcp <- Alamat Ip ISP Untuk Koneksi ke Internet
+***
+
 
 -> Install DNS Server
 
@@ -198,3 +200,5 @@ Kalau Berhasil Maka Hasilnya Akan Sama Seperti Dibawah
 
 
 
+
+***
