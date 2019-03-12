@@ -7,6 +7,7 @@ Adapun DNS Server dan Client DNS sendiri dinamakan sebagai name servers. Client 
 1. Konfigurasi Ip Address dengan perintah
 * `nano /etc/network/interfaces`
 * Isikan configurasi Ip Address Seperti dibawah
+
 `The primary network interface`
 `auto enp0s3`
 `iface enp0s3 inet static`
