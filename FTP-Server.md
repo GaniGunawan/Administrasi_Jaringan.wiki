@@ -18,4 +18,4 @@ Secara default semua user pada linux mempunya FTP account, untuk menambahkan use
 
 `adduser username`
 
-Lalu akan diminta memasukkan password dan identitas lainnya, setelah itu directory user tersebut ada di `/home/username`
+Lalu akan diminta memasukkan password dan identitas lainnya, setelah itu directory user tersebut ada di `cd /home/username`
