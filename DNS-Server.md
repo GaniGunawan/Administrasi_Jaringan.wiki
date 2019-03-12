@@ -28,4 +28,4 @@ Isikan configurasi Ip Address Seperti dibawah
 
 `auto enp0s8`
 
-`iface enp0s8 inet dhcp` <- Alamat Ip ISP Untuk Koneksi Keinternet
+`iface enp0s8 inet dhcp` <- Alamat Ip ISP Untuk Koneksi ke Internet
