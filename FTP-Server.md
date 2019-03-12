@@ -22,6 +22,6 @@ Lalu akan diminta memasukkan password dan identitas lainnya, setelah itu directo
 
 -> Cara Remote Menggunakan FTP
 
-Dengan menggunakan aplikasi Puty Client dapat me remote server berbasis CLI, hanya dengan memasukan Ip Server dan Port FTP nya diaplikasi Puty dan Server pun data diremote oleh Client
+Dengan menggunakan aplikasi Puty Client dapat me remote server berbasis CLI, hanya dengan memasukan Ip Server dan Port FTP nya diaplikasi Puty dan Server pun dapat diremote oleh Client.
 
-Contoh Ip Server 192.168.5.5 Port 22 - untuk FTP port yang dipake 22
+Contoh Ip Server 192.168.5.5 Port 22 -> untuk FTP port yang dipake 22
