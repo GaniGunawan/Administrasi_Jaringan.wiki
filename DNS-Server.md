@@ -10,25 +10,25 @@ Adapun DNS Server dan Client DNS sendiri dinamakan sebagai name servers. Client 
 
 Isikan konfigurasi Ip Address seperti dibawah
 
-`#The primary network interface`
+           #The primary network interface
 
-`auto enp0s3`
+           auto enp0s3
 
-`iface enp0s3 inet static <- Alamat Ip Server`
+           iface enp0s3 inet static <- Alamat Ip Server
 
-          `address 192.168.5.5`
+                           address 192.168.5.5
 
-          `netmask 255.255.255.0`
+                           netmask 255.255.255.0
 
-          `network 192.168.5.0`
+                           network 192.168.5.0
 
-          `dns-nameservers 192.168.5.5`
+                           dns-nameservers 192.168.5.5
 
-          `dns-search bem.poltektedc.org`
+                           dns-search bem.poltektedc.org
 
-`auto enp0s8`
+           auto enp0s8
 
-`iface enp0s8 inet dhcp <- Alamat Ip ISP Untuk Koneksi ke Internet`
+           iface enp0s8 inet dhcp <- Alamat Ip ISP Untuk Koneksi ke Internet
 
 -> Install DNS Server
 
@@ -42,24 +42,24 @@ Isikan konfigurasi Ip Address seperti dibawah
 
 `nano named.conf.local`
 
-Isikan konfigurasi Seperti Dibawah
+Isikan dipaling bawah konfigurasinya Seperti Berikut
 
-`zone "bem.poltektedc.org" {`
+            zone "bem.poltektedc.org" {
 
-`type master;`
+            type master;
 
-`file "/etc/bind/db.1";`
+            file "/etc/bind/db.1";
 
-`};`
+            };
 
 
-`zone "5.168.192.in-addr.arpa" {`
+            zone "5.168.192.in-addr.arpa" {
 
-`type master;`
+            type master;
 
-`file "/etc/bind/db.2";`
+            file "/etc/bind/db.2";
 
-`};`
+            };
 
 Sesudah itu save konfigurasinya dengan `ctrl+x` `y` `Enter`
 
@@ -75,83 +75,83 @@ Sesudah itu save konfigurasinya dengan `ctrl+x` `y` `Enter`
 
 Lalu Sesuaikan konfigurasi seperti dibawah
 
-`;`
+                ;
 
-`; BIND data file for local loopback interface`
+                ; BIND data file for local loopback interface
 
-`;`
+                ;
 
-`$TTL    604800`
+                $TTL    604800
 
-`@       IN      SOA     bem.poltektedc.org. root.bem.poltektedc.org. (`
+                @       IN      SOA     bem.poltektedc.org. root.bem.poltektedc.org. (
 
-                              `2         ; Serial`
+                                                2         ; Serial
 
-                         `604800         ; Refresh`
+                                           604800         ; Refresh
 
-                          `86400         ; Retry`
+                                            86400         ; Retry
 
-                        `2419200         ; Expire`
+                                          2419200         ; Expire
 
-                         `604800 )       ; Negative Cache TTL`
+                                           604800 )       ; Negative Cache TTL
 
-`;`
+               ;
 
-`@       IN      NS      bem.poltektedc.org.`
+               @       IN      NS      bem.poltektedc.org.
 
-`        IN      A       192.168.5.5`
+                       IN      A       192.168.5.5
 
-`        IN      A       192.168.5.5`
+                       IN      A       192.168.5.5
 
-`www     IN      A       192.168.5.5`
+               www     IN      A       192.168.5.5
 
 Sesudah Itu Save Konfigurasinya Tekan `ctrl+X` `y` `enter`
 
 -> Lalu Konfigurasi File db.2
 
-`;`
+               ;
 
-`; BIND reverse data file for local loopback interface`
+               ; BIND reverse data file for local loopback interface
 
-`;`
+               ;
 
-`$TTL    604800`
+               $TTL    604800
 
-`@       IN      SOA     bem.poltektedc.org. root.bem.poltektedc.org. (`
+               @       IN      SOA     bem.poltektedc.org. root.bem.poltektedc.org. (
 
-                              `1         ; Serial`
+                                               1         ; Serial
 
-                         `604800         ; Refresh`
+                                          604800         ; Refresh
 
-                          `86400         ; Retry`
+                                           86400         ; Retry
 
-                        `2419200         ; Expire`
+                                         2419200         ; Expire
 
-                         `604800 )       ; Negative Cache TTL`
+                                          604800 )       ; Negative Cache TTL
 
-`;`
+               ;
 
-`@       IN      NS      bem.poltektedc.org.`
+               @       IN      NS      bem.poltektedc.org.
 
-`5       IN      PTR     bem.poltektedc.org.`
+               5       IN      PTR     bem.poltektedc.org.
 
 Sesudah Itu Save Konfigurasinya Tekan `ctrl+X` `y` `enter`
 
--> Lalu Konfigurasi Hosts Server
+-> Lalu Konfigurasi Hosts Server dengan perintah `nano /etc/hosts`
 
 Lalu Sesuaikan Konfigurasinya Seperti Dibawah
 
-`127.0.0.1       localhost`
+              127.0.0.1       localhost
 
-`192.168.5.5     bem.poltektedc.org`
+              192.168.5.5     bem.poltektedc.org
 
-`# The following lines are desirable for IPv6 capable hosts`
+              # The following lines are desirable for IPv6 capable hosts`
 
-`::1     localhost ip6-localhost ip6-loopback`
+              ::1     localhost ip6-localhost ip6-loopback
 
-`ff02::1 ip6-allnodes`
+              ff02::1 ip6-allnodes 
 
-`ff02::2 ip6-allrouters`
+              ff02::2 ip6-allrouters
 
 Sesudah Itu Save Konfigurasinya Tekan `ctrl+X` `y` `enter`
 
@@ -167,13 +167,13 @@ Sesudah Itu Save Konfigurasinya Tekan `ctrl+X` `y` `enter`
 
 Kalau Berhasil Maka Hasilnya Akan Sama Seperti Dibawah
 
-`Server:         192.168.5.5`
+               Server:         192.168.5.5
 
-`Address:        192.168.5.5#53`
+               Address:        192.168.5.5#53
 
-`Name:   bem.poltektedc.org`
+               Name:   bem.poltektedc.org
 
-`Address: 192.168.5.5`
+               Address: 192.168.5.5
 
 -> Coba nslookup Lagi Dengan Menggunakan Ip Server
 
@@ -181,8 +181,8 @@ Kalau Berhasil Maka Hasilnya Akan Sama Seperti Dibawah
 
 Kalau Berhasil Maka Hasilnya Akan Sama Seperti Dibawah
 
-`Server:         192.168.5.5`
+               Server:         192.168.5.5
 
-`Address:        192.168.5.5#53`
+               Address:        192.168.5.5#53
 
-`5.5.168.192.in-addr.arpa        name = bem.poltektedc.org.`
+               5.5.168.192.in-addr.arpa        name = bem.poltektedc.org.
