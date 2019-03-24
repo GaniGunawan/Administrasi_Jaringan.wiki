@@ -14,6 +14,7 @@
 6. [SFTP Server](https://github.com/GaniGunawan/Administrasi_Jaringan/wiki/SFTP-Server)
 7. [Proxy Server](https://github.com/GaniGunawan/Administrasi_Jaringan/wiki/Proxy-Server)
 8. [Web Server & Database](https://github.com/GaniGunawan/Administrasi_Jaringan/wiki/Web-Server-&-Database-MySQL-PhpMyAdmin)
+9. [Nagios Server](https://github.com/GaniGunawan/Administrasi_Jaringan/wiki/Nagios-Server)
 
 
 
