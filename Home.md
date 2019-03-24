@@ -13,7 +13,7 @@
 5. [SSH Server](https://github.com/GaniGunawan/Administrasi_Jaringan/wiki/SSH-Server)
 6. [SFTP Server](https://github.com/GaniGunawan/Administrasi_Jaringan/wiki/SFTP-Server)
 7. [Proxy Server](https://github.com/GaniGunawan/Administrasi_Jaringan/wiki/Proxy-Server)
-8. [Web Server & Database](https://github.com/GaniGunawan/Administrasi_Jaringan/wiki/_new)
+8. [Web Server & Database](https://github.com/GaniGunawan/Administrasi_Jaringan/wiki/Web-Server-&-Database-MySQL-PhpMyAdmin)
 
 
 
