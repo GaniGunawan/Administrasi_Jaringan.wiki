@@ -24,4 +24,4 @@ Lalu akan diminta memasukkan password dan identitas lainnya, setelah itu directo
 
 Dengan menggunakan aplikasi FilleZilla / WinScp Client dapat mentransfer file dari Client ke Server, hanya dengan memasukan Hostnya yaitu Ip Server, Username dan Password Server, Port FTP yaitu 21
 
-Contoh Masukan Hostnya yaitu IP Server 192.168.5.5, username: gani password: server, dan Port 21
+Contoh Masukan Hostnya yaitu IP Server 192.168.5.5, username: gani, password: server, dan Port 21
