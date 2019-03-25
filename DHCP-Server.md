@@ -18,7 +18,7 @@
 
 -> Sesudah itu ketikan perintah
 
-`nano /etc/sysctl.conf` lalu cari `#net.ipv4.ip_forward=1` setalah itu hapus tanda #
+`nano /etc/sysctl.conf` lalu cari `#net.ipv4.ip_forward=1` setalah itu hapus tanda `#`
 
 -> Sesudah itu ketikan perintah
 
