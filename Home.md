@@ -15,6 +15,7 @@
 7. [Proxy Server](https://github.com/GaniGunawan/Administrasi_Jaringan/wiki/Proxy-Server)
 8. [Web Server & Database](https://github.com/GaniGunawan/Administrasi_Jaringan/wiki/Web-Server-&-Database-MySQL-PhpMyAdmin)
 9. [Nagios Server](https://github.com/GaniGunawan/Administrasi_Jaringan/wiki/Nagios-Server)
+10. [DHCP Server](https://github.com/GaniGunawan/Administrasi_Jaringan/wiki/DHCP-Server)
 
 
 
