@@ -20,8 +20,8 @@ Secara default semua user pada linux mempunya FTP account, untuk menambahkan use
 
 Lalu akan diminta memasukkan password dan identitas lainnya, setelah itu directory user tersebut ada di `cd /home/username`
 
--> Cara Remote Menggunakan FTP
+-> Cara Transfer File ke Server Menggunakan FTP
 
-Dengan menggunakan aplikasi Puty Client dapat me remote server berbasis CLI, hanya dengan memasukan IP Server dan Port FTP nya diaplikasi Puty dan Server pun dapat diremote oleh Client.
+Dengan menggunakan aplikasi FilleZilla / WinScp Client dapat mentransfer file dari Client ke Server, hanya dengan memasukan Hostnya yaitu Ip Server, Username dan Password Server, Port FTP yaitu 21
 
-Contoh Masukan IP Server 192.168.5.5 Port 21 diaplikasi Puty -> untuk FTP port yang dipake 21
+Contoh Masukan Hostnya yaitu IP Server 192.168.5.5, username: gani password: server, dan Port 21
