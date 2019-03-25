@@ -7,7 +7,7 @@
 ## Daftar Konfigurasi Ubuntu Server 16
 
 1. [Network Administration Tools](https://github.com/GaniGunawan/Administrasi_Jaringan/wiki/Network-Administration-Tools)
-2. [IP & DNS Server](https://github.com/GaniGunawan/Administrasi_Jaringan/wiki/IP-Address-&-DNS-Server)
+2. [IP Address & DNS Server](https://github.com/GaniGunawan/Administrasi_Jaringan/wiki/IP-Address-&-DNS-Server)
 3. [FTP Server](https://github.com/GaniGunawan/Administrasi_Jaringan/wiki/FTP-Server) 
 4. [Telnet Server](https://github.com/GaniGunawan/Administrasi_Jaringan/wiki/Telnet-Server)
 5. [SSH Server](https://github.com/GaniGunawan/Administrasi_Jaringan/wiki/SSH-Server)
