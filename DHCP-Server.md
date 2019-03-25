@@ -15,6 +15,17 @@
            #       Separate multiple interfaces with spaces, e.g. "eth0 eth1".
            INTERFACES="enp0s8"
 
+
+-> Sesudah itu ketikan perintah
+
+`nano /etc/sysctl.conf` lalu cari `#net.ipv4.ip_forward=1` setalah itu hapus tanda #
+
+-> Sesudah itu ketikan perintah
+
+`nano /etc/rc.local`
+
+Lalu tambahhkan dibaris akhir `iptables -t nat -A POSTROUTING -o enp0s8 -j MASQUERADE`
+
 -> Sesudah itu ketikan perintah `nano /etc/dhcp/dhcpd.conf` 
 Perintah ini bertujuan untuk menentukan alamat IP DHCP server kita dan range IP yang kita gunakan untuk clientnya
 
